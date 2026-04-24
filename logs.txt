@@ -1,0 +1,974 @@
+(new-recruitment-task-testdrive) 
+ayush@LAPTOP-S6U8TFPH MINGW64 /d/game_solver
+$ uv run python main.py advance stage3_strategy_v6 --loop
+HTTP Request: GET http://172.237.120.135/api/stages "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/1/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/2/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+=== Stage 3 ===
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks/31e8b9a8-0064-4f00-8936-66e0fe4545a0 "HTTP/1.1 200 OK"
+Solving task 31e8b9a8-0064-4f00-8936-66e0fe4545a0
+HTTP Request: GET http://172.237.120.135/api/stage/3/capabilities "HTTP/1.1 200 OK"
+   0 1 2 3 4 5 6 7 8 91011121314151617181920212223
+ 0◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 1🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜◈S
+ 2🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 3🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 4🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩
+ 5🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩⬜◈I🟩🟩🟩🟩🟩🟩🟩🟩
+ 6🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩◈S⬜🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 7🟩🟩🟩⬜⬜◈S🟩🟩🟩🟩⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 8🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 9🟩🟩🟩⬜🟩🟩🟩🟩🟩◈S⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+10🟩🟩🟩⬜🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩⬜🟩🟩🟩◈S🟩🟩🟩🟩🟩
+11🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜◈I⬜⬜⬜⬜⬜🟩🟩🟩🟩🟩
+12🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I⬜⬜⬜🟩🟩🟩
+13🟩◈S🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+14🟩⬜◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+15🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I🟩🟩🟩
+16🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜◈I⬜🟩
+17🟩🟩🟩🟩⬜🟩🟩◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+18🟩🟩🟩🟩◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+19🟩🟩🟩🟩🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+20🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜◈S🟩
+21🟩🟩🟩🟩🟩🟩◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+22🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜🏠🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+23🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩
+--- Turn 0 | Stone: 17 | Iron: 0/252 ---
+Building ROAD at (11, 22)
+Building ROAD at (10, 22)
+Building ROAD at (9, 22)
+Building ROAD at (8, 22)
+Building ROAD at (8, 21)
+Building ROAD at (7, 21)
+Building QUARRY at (6, 21)
+Building ROAD at (8, 20)
+--- Turn 0 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 10 | Iron: 0/252 ---
+Building QUARRY at (8, 19)
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (7, 20)
+Building ROAD at (7, 19)
+Building ROAD at (7, 18)
+--- Turn 1 | Stone: 2 | Iron: 0/252 ---
+--- Turn 2 | Stone: 2 | Iron: 0/252 ---
+--- Turn 2 | Stone: 12 | Iron: 0/252 ---
+Building QUARRY at (7, 17)
+Building ROAD at (13, 22)
+Building ROAD at (14, 22)
+--- Turn 2 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (15, 22)
+Building ROAD at (16, 22)
+Building ROAD at (17, 22)
+Building ROAD at (18, 22)
+Building ROAD at (19, 22)
+--- Turn 2 | Stone: 0 | Iron: 0/252 ---
+--- Turn 3 | Stone: 0 | Iron: 0/252 ---
+--- Turn 3 | Stone: 15 | Iron: 0/252 ---
+Building QUARRY at (19, 23)
+Building ROAD at (19, 21)
+Building ROAD at (19, 20)
+Building ROAD at (20, 20)
+Building ROAD at (20, 19)
+Building ROAD at (20, 18)
+--- Turn 3 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (20, 17)
+Building ROAD at (20, 16)
+--- Turn 3 | Stone: 3 | Iron: 0/252 ---
+--- Turn 4 | Stone: 3 | Iron: 0/252 ---
+--- Turn 4 | Stone: 23 | Iron: 0/252 ---
+Building MINE at (21, 16)
+--- Turn 4 | Stone: 8 | Iron: 0/252 ---
+--- Turn 5 | Stone: 8 | Iron: 0/252 ---
+--- Turn 5 | Stone: 28 | Iron: 0/252 ---
+Building SMELTER at (11, 21)
+--- Turn 5 | Stone: 8 | Iron: 0/252 ---
+--- Turn 6 | Stone: 8 | Iron: 0/252 ---
+--- Turn 6 | Stone: 28 | Iron: 0/252 ---
+Building SMELTER at (13, 21)
+--- Turn 6 | Stone: 8 | Iron: 2/252 ---
+--- Turn 6 | Stone: 8 | Iron: 2/252 ---
+--- Turn 7 | Stone: 8 | Iron: 2/252 ---
+--- Turn 7 | Stone: 28 | Iron: 4/252 ---
+Building MINE at (20, 15)
+--- Turn 7 | Stone: 13 | Iron: 4/252 ---
+--- Turn 8 | Stone: 13 | Iron: 4/252 ---
+--- Turn 8 | Stone: 33 | Iron: 6/252 ---
+Building SMELTER at (11, 23)
+--- Turn 8 | Stone: 13 | Iron: 6/252 ---
+--- Turn 9 | Stone: 13 | Iron: 6/252 ---
+--- Turn 9 | Stone: 33 | Iron: 8/252 ---
+Building SMELTER at (13, 23)
+--- Turn 9 | Stone: 13 | Iron: 10/252 ---
+--- Turn 9 | Stone: 13 | Iron: 10/252 ---
+--- Turn 10 | Stone: 13 | Iron: 10/252 ---
+--- Turn 10 | Stone: 33 | Iron: 14/252 ---
+Building SMELTER at (10, 21)
+Building ROAD at (19, 16)
+Building ROAD at (19, 15)
+Building ROAD at (19, 14)
+Building ROAD at (20, 14)
+Building ROAD at (20, 13)
+Building ROAD at (20, 12)
+Building ROAD at (19, 12)
+Building ROAD at (18, 12)
+--- Turn 10 | Stone: 5 | Iron: 14/252 ---
+--- Turn 11 | Stone: 5 | Iron: 14/252 ---
+--- Turn 11 | Stone: 25 | Iron: 18/252 ---
+Building MINE at (17, 12)
+--- Turn 11 | Stone: 10 | Iron: 18/252 ---
+--- Turn 12 | Stone: 10 | Iron: 18/252 ---
+--- Turn 12 | Stone: 30 | Iron: 22/252 ---
+Building SMELTER at (14, 21)
+--- Turn 12 | Stone: 10 | Iron: 24/252 ---
+--- Turn 12 | Stone: 10 | Iron: 24/252 ---
+--- Turn 13 | Stone: 10 | Iron: 24/252 ---
+--- Turn 13 | Stone: 30 | Iron: 30/252 ---
+Building SMELTER at (10, 23)
+--- Turn 13 | Stone: 10 | Iron: 30/252 ---
+--- Turn 14 | Stone: 10 | Iron: 30/252 ---
+--- Turn 14 | Stone: 30 | Iron: 36/252 ---
+Building SMELTER at (14, 23)
+--- Turn 14 | Stone: 10 | Iron: 38/252 ---
+--- Turn 14 | Stone: 10 | Iron: 38/252 ---
+--- Turn 15 | Stone: 10 | Iron: 38/252 ---
+--- Turn 15 | Stone: 30 | Iron: 46/252 ---
+Building SMELTER at (9, 21)
+Building ROAD at (18, 11)
+Building ROAD at (17, 11)
+Building ROAD at (16, 11)
+Building ROAD at (15, 11)
+Building ROAD at (14, 11)
+--- Turn 15 | Stone: 5 | Iron: 46/252 ---
+--- Turn 16 | Stone: 5 | Iron: 46/252 ---
+--- Turn 16 | Stone: 25 | Iron: 54/252 ---
+Building MINE at (13, 11)
+--- Turn 16 | Stone: 10 | Iron: 54/252 ---
+--- Turn 17 | Stone: 10 | Iron: 54/252 ---
+--- Turn 17 | Stone: 30 | Iron: 62/252 ---
+Building SMELTER at (15, 21)
+--- Turn 17 | Stone: 10 | Iron: 64/252 ---
+--- Turn 17 | Stone: 10 | Iron: 64/252 ---
+--- Turn 18 | Stone: 10 | Iron: 64/252 ---
+--- Turn 18 | Stone: 30 | Iron: 74/252 ---
+Building SMELTER at (9, 23)
+--- Turn 18 | Stone: 10 | Iron: 74/252 ---
+--- Turn 18 | Stone: 10 | Iron: 74/252 ---
+--- Turn 19 | Stone: 10 | Iron: 74/252 ---
+--- Turn 19 | Stone: 30 | Iron: 84/252 ---
+Building SMELTER at (15, 23)
+--- Turn 19 | Stone: 10 | Iron: 86/252 ---
+--- Turn 19 | Stone: 10 | Iron: 86/252 ---
+--- Turn 20 | Stone: 10 | Iron: 86/252 ---
+--- Turn 20 | Stone: 30 | Iron: 98/252 ---
+Building SMELTER at (9, 20)
+--- Turn 20 | Stone: 10 | Iron: 98/252 ---
+--- Turn 20 | Stone: 10 | Iron: 98/252 ---
+--- Turn 21 | Stone: 10 | Iron: 98/252 ---
+--- Turn 21 | Stone: 30 | Iron: 110/252 ---
+Building SMELTER at (16, 21)
+--- Turn 21 | Stone: 10 | Iron: 112/252 ---
+--- Turn 21 | Stone: 10 | Iron: 112/252 ---
+--- Turn 22 | Stone: 10 | Iron: 112/252 ---
+--- Turn 22 | Stone: 30 | Iron: 126/252 ---
+Building SMELTER at (7, 22)
+--- Turn 22 | Stone: 10 | Iron: 126/252 ---
+--- Turn 22 | Stone: 10 | Iron: 126/252 ---
+--- Turn 23 | Stone: 10 | Iron: 126/252 ---
+--- Turn 23 | Stone: 30 | Iron: 140/252 ---
+Building SMELTER at (8, 23)
+--- Turn 23 | Stone: 10 | Iron: 140/252 ---
+--- Turn 23 | Stone: 10 | Iron: 140/252 ---
+Strategy failed: Maximum number of turns reached (24).
+Halting due to strategy failure.
+(new-recruitment-task-testdrive) 
+ayush@LAPTOP-S6U8TFPH MINGW64 /d/game_solver
+$ uv run python main.py advance stage3_strategy_v6 --loop
+HTTP Request: GET http://172.237.120.135/api/stages "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/1/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/2/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+=== Stage 3 ===
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks/31e8b9a8-0064-4f00-8936-66e0fe4545a0 "HTTP/1.1 200 OK"
+Solving task 31e8b9a8-0064-4f00-8936-66e0fe4545a0
+HTTP Request: GET http://172.237.120.135/api/stage/3/capabilities "HTTP/1.1 200 OK"
+   0 1 2 3 4 5 6 7 8 91011121314151617181920212223
+ 0◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 1🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜◈S
+ 2🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 3🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 4🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩
+ 5🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩⬜◈I🟩🟩🟩🟩🟩🟩🟩🟩
+ 6🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩◈S⬜🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 7🟩🟩🟩⬜⬜◈S🟩🟩🟩🟩⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 8🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 9🟩🟩🟩⬜🟩🟩🟩🟩🟩◈S⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+10🟩🟩🟩⬜🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩⬜🟩🟩🟩◈S🟩🟩🟩🟩🟩
+11🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜◈I⬜⬜⬜⬜⬜🟩🟩🟩🟩🟩
+12🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I⬜⬜⬜🟩🟩🟩
+13🟩◈S🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+14🟩⬜◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+15🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I🟩🟩🟩
+16🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜◈I⬜🟩
+17🟩🟩🟩🟩⬜🟩🟩◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+18🟩🟩🟩🟩◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+19🟩🟩🟩🟩🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+20🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜◈S🟩
+21🟩🟩🟩🟩🟩🟩◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+22🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜🏠🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+23🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩
+--- Turn 0 | Stone: 17 | Iron: 0/252 ---
+Building ROAD at (12, 21)
+Building ROAD at (11, 21)
+Building ROAD at (10, 21)
+Building ROAD at (9, 21)
+Building ROAD at (8, 21)
+Building ROAD at (7, 21)
+Building QUARRY at (6, 21)
+Building ROAD at (12, 20)
+--- Turn 0 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (8, 20)
+--- Turn 0 | Stone: 4 | Iron: 0/252 ---
+--- Turn 1 | Stone: 4 | Iron: 0/252 ---
+--- Turn 1 | Stone: 9 | Iron: 0/252 ---
+--- Turn 2 | Stone: 9 | Iron: 0/252 ---
+--- Turn 2 | Stone: 14 | Iron: 0/252 ---
+Building QUARRY at (8, 19)
+Building ROAD at (12, 23)
+Building ROAD at (13, 23)
+Building ROAD at (14, 23)
+Building ROAD at (15, 23)
+--- Turn 2 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (16, 23)
+Building ROAD at (17, 23)
+Building ROAD at (18, 23)
+--- Turn 2 | Stone: 2 | Iron: 0/252 ---
+--- Turn 3 | Stone: 2 | Iron: 0/252 ---
+--- Turn 3 | Stone: 12 | Iron: 0/252 ---
+Building QUARRY at (19, 23)
+Building ROAD at (12, 19)
+Building ROAD at (12, 18)
+--- Turn 3 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (12, 17)
+Building ROAD at (12, 16)
+Building ROAD at (12, 15)
+Building ROAD at (12, 14)
+Building ROAD at (12, 13)
+--- Turn 3 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 15 | Iron: 0/252 ---
+Building ROAD at (12, 12)
+Building ROAD at (12, 11)
+--- Turn 4 | Stone: 13 | Iron: 0/252 ---
+--- Turn 5 | Stone: 13 | Iron: 0/252 ---
+--- Turn 5 | Stone: 28 | Iron: 0/252 ---
+Building MINE at (13, 11)
+--- Turn 5 | Stone: 13 | Iron: 0/252 ---
+--- Turn 6 | Stone: 13 | Iron: 0/252 ---
+--- Turn 6 | Stone: 28 | Iron: 0/252 ---
+Building SMELTER at (13, 21)
+Building ROAD at (13, 22)
+--- Turn 6 | Stone: 7 | Iron: 0/252 ---
+--- Turn 7 | Stone: 7 | Iron: 0/252 ---
+--- Turn 7 | Stone: 22 | Iron: 0/252 ---
+Building SMELTER at (14, 22)
+--- Turn 7 | Stone: 2 | Iron: 0/252 ---
+--- Turn 8 | Stone: 2 | Iron: 0/252 ---
+--- Turn 8 | Stone: 17 | Iron: 0/252 ---
+--- Turn 9 | Stone: 17 | Iron: 0/252 ---
+--- Turn 9 | Stone: 32 | Iron: 0/252 ---
+Building SMELTER at (11, 23)
+Building ROAD at (11, 17)
+Building ROAD at (10, 17)
+Building ROAD at (9, 17)
+Building ROAD at (8, 17)
+--- Turn 9 | Stone: 8 | Iron: 0/252 ---
+--- Turn 10 | Stone: 8 | Iron: 0/252 ---
+--- Turn 10 | Stone: 23 | Iron: 0/252 ---
+Building QUARRY at (7, 17)
+Building ROAD at (13, 12)
+Building ROAD at (14, 12)
+Building ROAD at (15, 12)
+Building ROAD at (16, 12)
+--- Turn 10 | Stone: 14 | Iron: 0/252 ---
+--- Turn 11 | Stone: 14 | Iron: 0/252 ---
+--- Turn 11 | Stone: 34 | Iron: 0/252 ---
+Building MINE at (17, 12)
+--- Turn 11 | Stone: 19 | Iron: 0/252 ---
+--- Turn 12 | Stone: 19 | Iron: 0/252 ---
+--- Turn 12 | Stone: 39 | Iron: 0/252 ---
+Building SMELTER at (11, 20)
+--- Turn 12 | Stone: 19 | Iron: 2/252 ---
+--- Turn 12 | Stone: 19 | Iron: 2/252 ---
+--- Turn 13 | Stone: 19 | Iron: 2/252 ---
+--- Turn 13 | Stone: 39 | Iron: 4/252 ---
+Building SMELTER at (13, 20)
+--- Turn 13 | Stone: 19 | Iron: 4/252 ---
+--- Turn 14 | Stone: 19 | Iron: 4/252 ---
+--- Turn 14 | Stone: 39 | Iron: 6/252 ---
+Building SMELTER at (15, 22)
+--- Turn 14 | Stone: 19 | Iron: 6/252 ---
+--- Turn 15 | Stone: 19 | Iron: 6/252 ---
+--- Turn 15 | Stone: 39 | Iron: 8/252 ---
+Building SMELTER at (10, 23)
+Building ROAD at (13, 16)
+Building ROAD at (14, 16)
+Building ROAD at (15, 16)
+Building ROAD at (16, 16)
+Building ROAD at (17, 16)
+Building ROAD at (18, 16)
+Building ROAD at (19, 16)
+Building ROAD at (20, 16)
+--- Turn 15 | Stone: 11 | Iron: 8/252 ---
+--- Turn 16 | Stone: 11 | Iron: 8/252 ---
+--- Turn 16 | Stone: 31 | Iron: 10/252 ---
+Building MINE at (21, 16)
+--- Turn 16 | Stone: 16 | Iron: 10/252 ---
+--- Turn 17 | Stone: 16 | Iron: 10/252 ---
+--- Turn 17 | Stone: 36 | Iron: 12/252 ---
+Building SMELTER at (11, 19)
+--- Turn 17 | Stone: 16 | Iron: 14/252 ---
+--- Turn 17 | Stone: 16 | Iron: 14/252 ---
+--- Turn 18 | Stone: 16 | Iron: 14/252 ---
+--- Turn 18 | Stone: 36 | Iron: 18/252 ---
+Building SMELTER at (13, 19)
+--- Turn 18 | Stone: 16 | Iron: 18/252 ---
+--- Turn 19 | Stone: 16 | Iron: 18/252 ---
+--- Turn 19 | Stone: 36 | Iron: 22/252 ---
+Building SMELTER at (10, 20)
+--- Turn 19 | Stone: 16 | Iron: 22/252 ---
+--- Turn 20 | Stone: 16 | Iron: 22/252 ---
+--- Turn 20 | Stone: 36 | Iron: 26/252 ---
+Building SMELTER at (16, 22)
+--- Turn 20 | Stone: 16 | Iron: 26/252 ---
+--- Turn 21 | Stone: 16 | Iron: 26/252 ---
+--- Turn 21 | Stone: 36 | Iron: 30/252 ---
+Building SMELTER at (9, 23)
+Building MINE at (20, 15)
+--- Turn 21 | Stone: 1 | Iron: 30/252 ---
+--- Turn 22 | Stone: 1 | Iron: 30/252 ---
+--- Turn 22 | Stone: 21 | Iron: 34/252 ---
+Building SMELTER at (11, 18)
+--- Turn 22 | Stone: 1 | Iron: 36/252 ---
+--- Turn 22 | Stone: 1 | Iron: 36/252 ---
+--- Turn 23 | Stone: 1 | Iron: 36/252 ---
+--- Turn 23 | Stone: 21 | Iron: 42/252 ---
+Building SMELTER at (13, 18)
+--- Turn 23 | Stone: 1 | Iron: 42/252 ---
+Strategy failed: Maximum number of turns reached (24).
+Halting due to strategy failure.
+(new-recruitment-task-testdrive) 
+ayush@LAPTOP-S6U8TFPH MINGW64 /d/game_solver
+$ uv run python main.py advance stage3_strategy_v6 --loop
+HTTP Request: GET http://172.237.120.135/api/stages "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/1/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/2/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+=== Stage 3 ===
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks/31e8b9a8-0064-4f00-8936-66e0fe4545a0 "HTTP/1.1 200 OK"
+Solving task 31e8b9a8-0064-4f00-8936-66e0fe4545a0
+HTTP Request: GET http://172.237.120.135/api/stage/3/capabilities "HTTP/1.1 200 OK"
+   0 1 2 3 4 5 6 7 8 91011121314151617181920212223
+ 0◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 1🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜◈S
+ 2🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 3🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 4🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩
+ 5🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩⬜◈I🟩🟩🟩🟩🟩🟩🟩🟩
+ 6🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩◈S⬜🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 7🟩🟩🟩⬜⬜◈S🟩🟩🟩🟩⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 8🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 9🟩🟩🟩⬜🟩🟩🟩🟩🟩◈S⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+10🟩🟩🟩⬜🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩⬜🟩🟩🟩◈S🟩🟩🟩🟩🟩
+11🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜◈I⬜⬜⬜⬜⬜🟩🟩🟩🟩🟩
+12🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I⬜⬜⬜🟩🟩🟩
+13🟩◈S🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+14🟩⬜◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+15🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I🟩🟩🟩
+16🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜◈I⬜🟩
+17🟩🟩🟩🟩⬜🟩🟩◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+18🟩🟩🟩🟩◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+19🟩🟩🟩🟩🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+20🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜◈S🟩
+21🟩🟩🟩🟩🟩🟩◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+22🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜🏠🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+23🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩
+--- Turn 0 | Stone: 17 | Iron: 0/252 ---
+Building ROAD at (11, 22)
+Building ROAD at (10, 22)
+Building ROAD at (9, 22)
+Building ROAD at (8, 22)
+Building ROAD at (8, 21)
+Building ROAD at (7, 21)
+Building QUARRY at (6, 21)
+Building ROAD at (8, 20)
+--- Turn 0 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 10 | Iron: 0/252 ---
+Building QUARRY at (8, 19)
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (13, 22)
+Building ROAD at (14, 22)
+Building ROAD at (15, 22)
+Building ROAD at (16, 22)
+Building ROAD at (17, 22)
+--- Turn 1 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 10 | Iron: 0/252 ---
+Building ROAD at (18, 22)
+Building ROAD at (19, 22)
+--- Turn 2 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 18 | Iron: 0/252 ---
+Building QUARRY at (19, 23)
+Building ROAD at (7, 20)
+Building ROAD at (7, 19)
+Building ROAD at (7, 18)
+Building ROAD at (6, 18)
+Building ROAD at (5, 18)
+Building ROAD at (5, 17)
+Building ROAD at (4, 17)
+Building ROAD at (4, 16)
+--- Turn 3 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (4, 15)
+Building ROAD at (4, 14)
+Building ROAD at (3, 14)
+Building ROAD at (3, 13)
+Building ROAD at (3, 12)
+--- Turn 3 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 15 | Iron: 0/252 ---
+Building ROAD at (3, 11)
+Building ROAD at (4, 11)
+Building ROAD at (5, 11)
+Building ROAD at (6, 11)
+Building ROAD at (7, 11)
+Building ROAD at (8, 11)
+Building ROAD at (9, 11)
+Building ROAD at (10, 11)
+Building ROAD at (11, 11)
+Building ROAD at (12, 11)
+--- Turn 4 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 20 | Iron: 0/252 ---
+Building MINE at (13, 11)
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 20 | Iron: 0/252 ---
+Building SMELTER at (11, 21)
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 30 | Iron: 6/252 ---
+Building SMELTER at (13, 21)
+--- Turn 8 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 25 | Iron: 8/252 ---
+Building SMELTER at (11, 23)
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 20 | Iron: 14/252 ---
+Building QUARRY at (7, 17)
+Building ROAD at (12, 10)
+Building ROAD at (13, 10)
+Building ROAD at (14, 10)
+Building ROAD at (14, 11)
+Building ROAD at (15, 11)
+Building ROAD at (16, 11)
+Building ROAD at (17, 11)
+--- Turn 10 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 28 | Iron: 18/252 ---
+Building MINE at (17, 12)
+--- Turn 11 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 33 | Iron: 22/252 ---
+Building SMELTER at (13, 23)
+--- Turn 12 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 33 | Iron: 26/252 ---
+Building SMELTER at (10, 21)
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 33 | Iron: 34/252 ---
+Building SMELTER at (14, 21)
+--- Turn 14 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 33 | Iron: 40/252 ---
+Building SMELTER at (10, 23)
+Building ROAD at (19, 21)
+Building ROAD at (19, 20)
+Building ROAD at (20, 20)
+Building ROAD at (21, 20)
+Building ROAD at (21, 19)
+Building ROAD at (22, 19)
+Building ROAD at (22, 18)
+Building ROAD at (22, 17)
+Building ROAD at (22, 16)
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 24 | Iron: 50/252 ---
+Building MINE at (21, 16)
+--- Turn 16 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 29 | Iron: 68/252 ---
+Building SMELTER at (14, 23)
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 29 | Iron: 81/252 ---
+Building SMELTER at (9, 21)
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 29 | Iron: 98/252 ---
+Building SMELTER at (15, 21)
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 29 | Iron: 113/252 ---
+Building SMELTER at (9, 23)
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 29 | Iron: 132/252 ---
+Building SMELTER at (15, 23)
+Building ROAD at (22, 15)
+Building ROAD at (21, 15)
+--- Turn 21 | Stone: 7 | Iron: 132/252 ---
+--- Turn 21 | Stone: 7 | Iron: 132/252 ---
+--- Turn 22 | Stone: 7 | Iron: 132/252 ---
+--- Turn 22 | Stone: 27 | Iron: 149/252 ---
+Building MINE at (20, 15)
+--- Turn 22 | Stone: 12 | Iron: 149/252 ---
+--- Turn 22 | Stone: 12 | Iron: 149/252 ---
+--- Turn 23 | Stone: 12 | Iron: 149/252 ---
+--- Turn 23 | Stone: 32 | Iron: 173/252 ---
+Building SMELTER at (9, 20)
+--- Turn 23 | Stone: 12 | Iron: 174/252 ---
+--- Turn 23 | Stone: 12 | Iron: 174/252 ---
+Strategy failed: Maximum number of turns reached (24).
+Halting due to strategy failure.
+(new-recruitment-task-testdrive) 
+ayush@LAPTOP-S6U8TFPH MINGW64 /d/game_solver
+$ uv run python main.py advance stage3_strategy_v6 --loop
+HTTP Request: GET http://172.237.120.135/api/stages "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/1/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/2/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+=== Stage 3 ===
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks/31e8b9a8-0064-4f00-8936-66e0fe4545a0 "HTTP/1.1 200 OK"
+Solving task 31e8b9a8-0064-4f00-8936-66e0fe4545a0
+HTTP Request: GET http://172.237.120.135/api/stage/3/capabilities "HTTP/1.1 200 OK"
+   0 1 2 3 4 5 6 7 8 91011121314151617181920212223
+ 0◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 1🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜◈S
+ 2🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 3🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 4🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩
+ 5🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩⬜◈I🟩🟩🟩🟩🟩🟩🟩🟩
+ 6🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩◈S⬜🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 7🟩🟩🟩⬜⬜◈S🟩🟩🟩🟩⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 8🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 9🟩🟩🟩⬜🟩🟩🟩🟩🟩◈S⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+10🟩🟩🟩⬜🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩⬜🟩🟩🟩◈S🟩🟩🟩🟩🟩
+11🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜◈I⬜⬜⬜⬜⬜🟩🟩🟩🟩🟩
+12🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I⬜⬜⬜🟩🟩🟩
+13🟩◈S🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+14🟩⬜◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+15🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I🟩🟩🟩
+16🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜◈I⬜🟩
+17🟩🟩🟩🟩⬜🟩🟩◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+18🟩🟩🟩🟩◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+19🟩🟩🟩🟩🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+20🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜◈S🟩
+21🟩🟩🟩🟩🟩🟩◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+22🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜🏠🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+23🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩
+--- Turn 0 | Stone: 17 | Iron: 0/252 ---
+Building ROAD at (11, 22)
+Building ROAD at (10, 22)
+Building ROAD at (9, 22)
+Building ROAD at (8, 22)
+Building ROAD at (8, 21)
+Building ROAD at (7, 21)
+Building QUARRY at (6, 21)
+Building ROAD at (8, 20)
+--- Turn 0 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 10 | Iron: 0/252 ---
+Building QUARRY at (8, 19)
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (13, 22)
+Building ROAD at (14, 22)
+Building ROAD at (15, 22)
+Building ROAD at (16, 22)
+Building ROAD at (17, 22)
+--- Turn 1 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 10 | Iron: 0/252 ---
+Building ROAD at (18, 22)
+Building ROAD at (19, 22)
+--- Turn 2 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 18 | Iron: 0/252 ---
+Building QUARRY at (19, 23)
+Building ROAD at (7, 20)
+Building ROAD at (7, 19)
+Building ROAD at (7, 18)
+Building ROAD at (6, 18)
+Building ROAD at (5, 18)
+Building ROAD at (5, 17)
+Building ROAD at (4, 17)
+Building ROAD at (4, 16)
+--- Turn 3 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (4, 15)
+Building ROAD at (4, 14)
+Building ROAD at (3, 14)
+Building ROAD at (3, 13)
+Building ROAD at (3, 12)
+--- Turn 3 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 15 | Iron: 0/252 ---
+Building ROAD at (3, 11)
+Building ROAD at (4, 11)
+Building ROAD at (5, 11)
+Building ROAD at (6, 11)
+Building ROAD at (7, 11)
+Building ROAD at (8, 11)
+Building ROAD at (9, 11)
+Building ROAD at (10, 11)
+Building ROAD at (11, 11)
+Building ROAD at (12, 11)
+--- Turn 4 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 20 | Iron: 0/252 ---
+Building MINE at (13, 11)
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 20 | Iron: 0/252 ---
+Building SMELTER at (11, 21)
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 30 | Iron: 6/252 ---
+Building SMELTER at (13, 21)
+--- Turn 8 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 25 | Iron: 8/252 ---
+Building SMELTER at (11, 23)
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 20 | Iron: 14/252 ---
+Building QUARRY at (7, 17)
+Building ROAD at (12, 10)
+Building ROAD at (13, 10)
+Building ROAD at (14, 10)
+Building ROAD at (14, 11)
+Building ROAD at (15, 11)
+Building ROAD at (16, 11)
+Building ROAD at (17, 11)
+--- Turn 10 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 28 | Iron: 18/252 ---
+Building MINE at (17, 12)
+--- Turn 11 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 33 | Iron: 22/252 ---
+Building SMELTER at (13, 23)
+--- Turn 12 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 33 | Iron: 26/252 ---
+Building SMELTER at (10, 21)
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 33 | Iron: 34/252 ---
+Building SMELTER at (14, 21)
+--- Turn 14 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 33 | Iron: 40/252 ---
+Building SMELTER at (10, 23)
+Building ROAD at (19, 21)
+Building ROAD at (19, 20)
+Building ROAD at (20, 20)
+Building ROAD at (21, 20)
+Building ROAD at (21, 19)
+Building ROAD at (22, 19)
+Building ROAD at (22, 18)
+Building ROAD at (22, 17)
+Building ROAD at (22, 16)
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 24 | Iron: 50/252 ---
+Building MINE at (21, 16)
+--- Turn 16 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 29 | Iron: 68/252 ---
+Building SMELTER at (14, 23)
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 29 | Iron: 81/252 ---
+Building SMELTER at (9, 21)
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 29 | Iron: 98/252 ---
+Building SMELTER at (15, 21)
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 29 | Iron: 113/252 ---
+Building SMELTER at (9, 23)
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 29 | Iron: 132/252 ---
+Building SMELTER at (15, 23)
+Building ROAD at (18, 11)
+Building ROAD at (18, 12)
+Building ROAD at (19, 12)
+Building ROAD at (20, 12)
+Building ROAD at (20, 13)
+Building ROAD at (20, 14)
+--- Turn 21 | Stone: 3 | Iron: 132/252 ---
+--- Turn 21 | Stone: 3 | Iron: 132/252 ---
+--- Turn 22 | Stone: 3 | Iron: 132/252 ---
+--- Turn 22 | Stone: 23 | Iron: 149/252 ---
+Building MINE at (20, 15)
+--- Turn 22 | Stone: 8 | Iron: 149/252 ---
+--- Turn 22 | Stone: 8 | Iron: 149/252 ---
+--- Turn 23 | Stone: 8 | Iron: 149/252 ---
+--- Turn 23 | Stone: 28 | Iron: 166/252 ---
+Building SMELTER at (9, 20)
+--- Turn 23 | Stone: 8 | Iron: 167/252 ---
+--- Turn 23 | Stone: 8 | Iron: 167/252 ---
+Strategy failed: Maximum number of turns reached (24).
+Halting due to strategy failure.
+(new-recruitment-task-testdrive) 
+ayush@LAPTOP-S6U8TFPH MINGW64 /d/game_solver
+$ uv run python main.py advance stage3_strategy_v6 --loop
+HTTP Request: GET http://172.237.120.135/api/stages "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/1/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/2/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+=== Stage 3 ===
+HTTP Request: GET http://172.237.120.135/api/stage/3/progress "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks "HTTP/1.1 200 OK"
+HTTP Request: GET http://172.237.120.135/api/stage/3/tasks/31e8b9a8-0064-4f00-8936-66e0fe4545a0 "HTTP/1.1 200 OK"
+Solving task 31e8b9a8-0064-4f00-8936-66e0fe4545a0
+HTTP Request: GET http://172.237.120.135/api/stage/3/capabilities "HTTP/1.1 200 OK"
+   0 1 2 3 4 5 6 7 8 91011121314151617181920212223
+ 0◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 1🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜◈S
+ 2🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 3🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩
+ 4🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩
+ 5🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩⬜◈I🟩🟩🟩🟩🟩🟩🟩🟩
+ 6🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩◈S⬜🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 7🟩🟩🟩⬜⬜◈S🟩🟩🟩🟩⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 8🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩◈I🟩🟩🟩🟩🟩🟩🟩🟩🟩
+ 9🟩🟩🟩⬜🟩🟩🟩🟩🟩◈S⬜🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩
+10🟩🟩🟩⬜🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩⬜🟩🟩🟩◈S🟩🟩🟩🟩🟩
+11🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜◈I⬜⬜⬜⬜⬜🟩🟩🟩🟩🟩
+12🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I⬜⬜⬜🟩🟩🟩
+13🟩◈S🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+14🟩⬜◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩
+15🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈I🟩🟩🟩
+16🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜◈I⬜🟩
+17🟩🟩🟩🟩⬜🟩🟩◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+18🟩🟩🟩🟩◈S⬜⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+19🟩🟩🟩🟩🟩🟩🟩⬜◈S🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩
+20🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜◈S🟩
+21🟩🟩🟩🟩🟩🟩◈S⬜⬜🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+22🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜🏠🟩🟩🟩🟩🟩🟩⬜🟩🟩🟩🟩
+23🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩◈S🟩🟩🟩🟩
+--- Turn 0 | Stone: 17 | Iron: 0/252 ---
+Building ROAD at (11, 22)
+Building ROAD at (10, 22)
+Building ROAD at (9, 22)
+Building ROAD at (8, 22)
+Building ROAD at (8, 21)
+Building ROAD at (7, 21)
+Building QUARRY at (6, 21)
+Building ROAD at (8, 20)
+--- Turn 0 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+--- Turn 1 | Stone: 10 | Iron: 0/252 ---
+Building QUARRY at (8, 19)
+--- Turn 1 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (13, 22)
+Building ROAD at (14, 22)
+Building ROAD at (15, 22)
+Building ROAD at (16, 22)
+Building ROAD at (17, 22)
+--- Turn 1 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 0 | Iron: 0/252 ---
+--- Turn 2 | Stone: 10 | Iron: 0/252 ---
+Building ROAD at (18, 22)
+Building ROAD at (19, 22)
+--- Turn 2 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 8 | Iron: 0/252 ---
+--- Turn 3 | Stone: 18 | Iron: 0/252 ---
+Building QUARRY at (19, 23)
+Building ROAD at (7, 20)
+Building ROAD at (7, 19)
+Building ROAD at (7, 18)
+Building ROAD at (6, 18)
+Building ROAD at (5, 18)
+Building ROAD at (5, 17)
+Building ROAD at (4, 17)
+Building ROAD at (4, 16)
+--- Turn 3 | Stone: 5 | Iron: 0/252 ---
+Building ROAD at (4, 15)
+Building ROAD at (4, 14)
+Building ROAD at (3, 14)
+Building ROAD at (3, 13)
+Building ROAD at (3, 12)
+--- Turn 3 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 0 | Iron: 0/252 ---
+--- Turn 4 | Stone: 15 | Iron: 0/252 ---
+Building ROAD at (3, 11)
+Building ROAD at (4, 11)
+Building ROAD at (5, 11)
+Building ROAD at (6, 11)
+Building ROAD at (7, 11)
+Building ROAD at (8, 11)
+Building ROAD at (9, 11)
+Building ROAD at (10, 11)
+Building ROAD at (11, 11)
+Building ROAD at (12, 11)
+--- Turn 4 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 5 | Stone: 20 | Iron: 0/252 ---
+Building MINE at (13, 11)
+--- Turn 5 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 5 | Iron: 0/252 ---
+--- Turn 6 | Stone: 20 | Iron: 0/252 ---
+Building SMELTER at (11, 21)
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 6 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 0 | Iron: 2/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 7 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 15 | Iron: 4/252 ---
+--- Turn 8 | Stone: 30 | Iron: 6/252 ---
+Building SMELTER at (13, 21)
+--- Turn 8 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 10 | Iron: 6/252 ---
+--- Turn 9 | Stone: 25 | Iron: 8/252 ---
+Building SMELTER at (11, 23)
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 9 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 5 | Iron: 10/252 ---
+--- Turn 10 | Stone: 20 | Iron: 14/252 ---
+Building QUARRY at (7, 17)
+Building ROAD at (12, 10)
+Building ROAD at (13, 10)
+Building ROAD at (14, 10)
+Building ROAD at (14, 11)
+Building ROAD at (15, 11)
+Building ROAD at (16, 11)
+Building ROAD at (17, 11)
+--- Turn 10 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 8 | Iron: 14/252 ---
+--- Turn 11 | Stone: 28 | Iron: 18/252 ---
+Building MINE at (17, 12)
+--- Turn 11 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 13 | Iron: 18/252 ---
+--- Turn 12 | Stone: 33 | Iron: 22/252 ---
+Building SMELTER at (13, 23)
+--- Turn 12 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 13 | Iron: 22/252 ---
+--- Turn 13 | Stone: 33 | Iron: 26/252 ---
+Building SMELTER at (10, 21)
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 13 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 13 | Iron: 28/252 ---
+--- Turn 14 | Stone: 33 | Iron: 34/252 ---
+Building SMELTER at (14, 21)
+--- Turn 14 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 13 | Iron: 34/252 ---
+--- Turn 15 | Stone: 33 | Iron: 40/252 ---
+Building SMELTER at (10, 23)
+Building ROAD at (19, 21)
+Building ROAD at (19, 20)
+Building ROAD at (20, 20)
+Building ROAD at (21, 20)
+Building ROAD at (21, 19)
+Building ROAD at (22, 19)
+Building ROAD at (22, 18)
+Building ROAD at (22, 17)
+Building ROAD at (22, 16)
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 15 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 4 | Iron: 42/252 ---
+--- Turn 16 | Stone: 24 | Iron: 50/252 ---
+Building MINE at (21, 16)
+--- Turn 16 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 9 | Iron: 55/252 ---
+--- Turn 17 | Stone: 29 | Iron: 68/252 ---
+Building SMELTER at (14, 23)
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 17 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 9 | Iron: 68/252 ---
+--- Turn 18 | Stone: 29 | Iron: 81/252 ---
+Building SMELTER at (9, 21)
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 18 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 9 | Iron: 83/252 ---
+--- Turn 19 | Stone: 29 | Iron: 98/252 ---
+Building SMELTER at (15, 21)
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 19 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 9 | Iron: 98/252 ---
+--- Turn 20 | Stone: 29 | Iron: 113/252 ---
+Building SMELTER at (9, 23)
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 20 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 9 | Iron: 115/252 ---
+--- Turn 21 | Stone: 29 | Iron: 132/252 ---
+Building SMELTER at (15, 23)
+Building ROAD at (22, 15)
+Building ROAD at (21, 15)
+--- Turn 21 | Stone: 7 | Iron: 132/252 ---
+--- Turn 21 | Stone: 7 | Iron: 132/252 ---
+--- Turn 22 | Stone: 7 | Iron: 132/252 ---
+--- Turn 22 | Stone: 27 | Iron: 149/252 ---
+Building MINE at (20, 15)
+--- Turn 22 | Stone: 12 | Iron: 149/252 ---
+--- Turn 22 | Stone: 12 | Iron: 149/252 ---
+--- Turn 23 | Stone: 12 | Iron: 149/252 ---
+--- Turn 23 | Stone: 32 | Iron: 173/252 ---
+Building SMELTER at (9, 20)
+--- Turn 23 | Stone: 12 | Iron: 174/252 ---
+--- Turn 23 | Stone: 12 | Iron: 174/252 ---
+Strategy failed: Maximum number of turns reached (24).
+Halting due to strategy failure.
+(new-recruitment-task-testdrive) 

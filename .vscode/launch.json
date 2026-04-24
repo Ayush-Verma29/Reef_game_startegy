@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Stage3 Solver",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "main.py",
+            "args": [
+                "solve-task",
+                "--stage", "3",
+                "--task-id", "91f83e40-8695-4ece-9e74-9da5a1c72af4",
+                "--show-plan",
+                "--plan-step",
+                "stage3_solver"
+            ],
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ]
+}
